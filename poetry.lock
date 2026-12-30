@@ -267,7 +267,7 @@ description = "Foreign Function Interface for Python calling C code."
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
-markers = "(platform_python_implementation != \"PyPy\" or sys_platform == \"darwin\") and (sys_platform == \"linux\" or sys_platform == \"darwin\")"
+markers = "(sys_platform == \"linux\" or sys_platform == \"darwin\") and (platform_python_implementation != \"PyPy\" or sys_platform == \"darwin\")"
 files = [
     {file = "cffi-2.1.1-cp310-cp310-macosx_10_15_x86_64.whl", hash = "sha256:baed1e86cc735622097354b9d1281406caf42ff42a886d29faa8e8d1630333be"},
     {file = "cffi-2.1.1-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:ca82be1a1d406ecfe1d25dc16cb33488e5a16bf4438c9fb590484ea29d92478b"},
@@ -684,7 +684,7 @@ files = [
 
 [package.dependencies]
 cffi = [
-    {version = ">=2.0.0", markers = "python_full_version < \"3.15.0\" and platform_python_implementation != \"PyPy\""},
+    {version = ">=2.0.0", markers = "platform_python_implementation != \"PyPy\""},
     {version = ">=2.1.1", markers = "python_full_version >= \"3.15.0\" and platform_python_implementation != \"PyPy\""},
 ]
 typing-extensions = {version = ">=4.13.2", markers = "python_full_version < \"3.11.0\""}
@@ -2229,7 +2229,7 @@ description = "C parser in Python"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
-markers = "(sys_platform == \"linux\" or sys_platform == \"darwin\") and implementation_name != \"PyPy\" and python_version == \"3.10\" and (platform_python_implementation != \"PyPy\" or sys_platform == \"darwin\")"
+markers = "(sys_platform == \"linux\" and platform_python_implementation != \"PyPy\" or sys_platform == \"darwin\") and implementation_name != \"PyPy\" and python_version == \"3.10\""
 files = [
     {file = "pycparser-3.11-py3-none-any.whl", hash = "sha256:51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80"},
     {file = "pycparser-3.11.tar.gz", hash = "sha256:d875f09c3507d00e1aba0eecc6dcadc1352f30fff09dc6bff2f1c2935e97c2bc"},
@@ -2242,7 +2242,7 @@ description = "C parser in Python"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
-markers = "(platform_python_implementation != \"PyPy\" or sys_platform == \"darwin\") and implementation_name != \"PyPy\" and (sys_platform == \"linux\" or sys_platform == \"darwin\") and python_version >= \"3.11\""
+markers = "(platform_python_implementation != \"PyPy\" or sys_platform == \"darwin\") and implementation_name != \"PyPy\" and python_version >= \"3.11\" and (sys_platform == \"linux\" or sys_platform == \"darwin\")"
 files = [
     {file = "pycparser-3.12-py3-none-any.whl", hash = "sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"},
     {file = "pycparser-3.12.tar.gz", hash = "sha256:f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6"},
@@ -2878,7 +2878,7 @@ description = "Backported and Experimental Type Hints for Python 3.9+"
 optional = false
 python-versions = ">=3.9"
 groups = ["dev"]
-markers = "python_version < \"3.15\" and (sys_platform != \"emscripten\" or python_version <= \"3.12\")"
+markers = "python_version < \"3.15\" and (sys_platform != \"emscripten\" or python_version < \"3.13\")"
 files = [
     {file = "typing_extensions-4.16.0-py3-none-any.whl", hash = "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"},
     {file = "typing_extensions-4.16.0.tar.gz", hash = "sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5"},
@@ -3045,4 +3045,4 @@ type = ["pytest-mypy (>=1.0.1) ; platform_python_implementation != \"PyPy\""]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<4.0"
-content-hash = "14134aebc2dab5e6ab9612c2ca4824834dc6df566f0cdfd3ff9832005b6ace86"
+content-hash = "0b765db99db2947496450f49077ac494d168f0ddfb504e8b6a79966fdcea28ab"
