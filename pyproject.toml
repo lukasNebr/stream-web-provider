@@ -29,15 +29,12 @@ flake8 = "*"
 flake8-pyproject = "*"
 pip = "*"
 poetry = ">=2.5.3 <3"
-filelock = [
-    { version = "4.1.0", python = ">=3.10,<3.11" },
-    { version = ">=4.3", python = ">=3.11" },
-]
+filelock = ">=4.3"  # poetry dependency - needed to fix security vulnerability in poetry-core
 pylint = "*"
 twine = "*"
 
 [tool.poetry.dependencies]
-python = ">=3.10,<4.0"
+python = ">=3.11,<4.0"
 flask = "*"
 opencv-python = "*"
 
