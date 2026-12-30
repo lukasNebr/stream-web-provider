@@ -28,7 +28,7 @@ stream-web-provider = "stream_web_provider.main:main"
 flake8 = "*"
 flake8-pyproject = "*"
 pip = "*"
-poetry = "^2.5"
+poetry = "<=2.5.4 <3"
 pylint = "*"
 twine = "*"
 
